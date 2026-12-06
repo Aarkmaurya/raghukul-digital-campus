@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Raghukul Academy crest</title>
+  <path d="M32 3 55 11v18c0 15-9 25-23 32C18 54 9 44 9 29V11L32 3Z" fill="#102b50"/>
+  <path d="M32 7 51 14v15c0 12-7 21-19 27C20 50 13 41 13 29V14L32 7Z" fill="none" stroke="#d8c49e" stroke-width="1.5"/>
+  <path d="M21 23h22v3H21zm0 6h22v3H21z" fill="#fff"/>
+  <path d="M24 19h16l-8-6-8 6Z" fill="#d8c49e"/>
+  <path d="M26 37h12v10H26z" fill="#d8c49e"/>
+  <path d="M29 37v10m6-10v10" stroke="#102b50" stroke-width="1.2"/>
+  <circle cx="32" cy="54" r="1.4" fill="#d8c49e"/>
+</svg>
