@@ -44,14 +44,27 @@
     }, { passive: true });
   }
 
+  // The homepage sections preview dedicated pages, so map each section to
+  // its corresponding navigation destination instead of a stale #fragment.
+  const sectionPageMap = {
+    about: "about.html",
+    learning: "academics.html",
+    campus: "facilities.html",
+    admissions: "admissions.html",
+    contact: "contact.html"
+  };
   const sections = [...document.querySelectorAll("main section[id]")];
   if ("IntersectionObserver" in window && sections.length) {
     const activeObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
-        const current = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
-        document.querySelectorAll(".nav-link").forEach((link) => link.classList.remove("active"));
-        if (current) current.classList.add("active");
+        const destination = sectionPageMap[entry.target.id];
+        if (!destination) return;
+        const current = document.querySelector(`.primary-nav a[href="${destination}"]`);
+        if (!current) return;
+        document.querySelectorAll(".primary-nav .nav-link, .primary-nav .nav-cta")
+          .forEach((link) => link.classList.remove("active"));
+        current.classList.add("active");
       });
     }, { rootMargin: "-35% 0px -55% 0px" });
     sections.forEach((section) => activeObserver.observe(section));
