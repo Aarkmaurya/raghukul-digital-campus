@@ -85,3 +85,34 @@ Base: `main` at `2d41608d192338818f189c56fecbc9ebc576b0ca`
 - [ ] Gallery
 - [ ] Notices
 - [ ] Contact
+
+
+## Eight-page website rollout — source implementation (2026-12-06)
+
+- Added dedicated pages: Academics, Facilities, Admissions, Gallery, Notices and Contact.
+- The existing Home and About Us pages now link to the full eight-page navigation.
+- All eight page headers use the same navigation labels and shared stylesheet/interaction layer.
+- Added responsive page components for gallery placeholders, notice empty state and verified-contact placeholders.
+- Updated homepage calls to action to open the relevant dedicated pages rather than jumping to incomplete homepage sections.
+- Kept unconfirmed curriculum, class levels, facilities, admission rules/dates/fees, notices, photographs and contact details clearly marked for school confirmation.
+- No real student images or personal data were added.
+
+### Static checks performed
+
+- Successfully fetched all eight HTML pages from the development branch.
+- Confirmed the eight navigation destinations are present in each page's source.
+- Confirmed all eight page files exist on the development branch.
+- These are repository/source checks only. No live browser test, mobile interaction test, or GitHub Pages deployment has been performed.
+
+### Rollout status
+
+- [x] Home
+- [x] About Us
+- [x] Academics
+- [x] Facilities
+- [x] Admissions
+- [x] Gallery
+- [x] Notices
+- [x] Contact
+
+All eight pages are implemented on the development branch. The public main branch and deployed GitHub Pages website have not been changed.
