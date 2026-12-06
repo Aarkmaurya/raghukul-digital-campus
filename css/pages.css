@@ -1,0 +1,48 @@
+/* Shared interior-page layout — Raghukul Digital Campus */
+.page-hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(58px, 8vw, 104px) 0 clamp(54px, 7vw, 86px);
+  background: linear-gradient(112deg, #f8fafc 0%, #eef3f8 100%);
+  border-bottom: 1px solid #e5eaf0;
+}
+.page-hero::after {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  right: -170px;
+  top: -230px;
+  border: 1px solid rgba(36, 91, 145, .12);
+  border-radius: 50%;
+  box-shadow: 0 0 0 42px rgba(36, 91, 145, .025), 0 0 0 84px rgba(36, 91, 145, .02);
+  pointer-events: none;
+}
+.breadcrumbs { position: relative; z-index: 1; margin-bottom: 25px; color: #6c7d90; font-size: 11px; }
+.breadcrumbs a { color: #245b91; font-weight: 700; }
+.page-hero h1 { position: relative; z-index: 1; max-width: 800px; margin-bottom: 18px; }
+.page-hero-copy { position: relative; z-index: 1; max-width: 650px; margin: 0; color: #5e6d7f; font-size: 16px; line-height: 1.9; }
+.page-section { padding: clamp(62px, 8vw, 104px) 0; }
+.page-section-white { background: #fff; }
+.page-section-soft { background: #f4f7fa; }
+.page-two-column { display: grid; grid-template-columns: .9fr 1.1fr; align-items: start; gap: clamp(32px, 7vw, 90px); }
+.page-copy { color: #5e6d7f; font-size: 14px; line-height: 1.95; }
+.page-copy p:last-child { margin-bottom: 0; }
+.page-kicker { margin: 0 0 17px; color: #245b91; font-size: 10px; font-weight: 700; letter-spacing: .18em; }
+.value-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 38px; }
+.value-card { min-height: 210px; padding: 25px; background: #fff; border: 1px solid #e5eaf0; }
+.value-card-index { color: #9cabc0; font-size: 10px; font-weight: 700; letter-spacing: .14em; }
+.value-card h3 { margin: 28px 0 10px; color: #102b50; font-family: var(--display); font-size: 18px; }
+.value-card p { margin: 0; color: #718094; font-size: 12px; line-height: 1.85; }
+.verification-note { padding: 20px 22px; background: #f7f9fb; border-left: 3px solid #c9a76a; color: #5e6d7f; font-size: 12px; line-height: 1.8; }
+.page-cta { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding: 30px; background: #102b50; color: #fff; }
+.page-cta h2 { max-width: 580px; color: #fff; font-size: clamp(25px, 3vw, 36px); }
+.page-cta p { max-width: 480px; margin: 10px 0 0; color: #c5d1de; font-size: 12px; line-height: 1.8; }
+.page-cta .button { flex: 0 0 auto; }
+@media (max-width: 720px) {
+  .page-two-column { grid-template-columns: 1fr; gap: 24px; }
+  .value-grid { grid-template-columns: 1fr; gap: 12px; }
+  .value-card { min-height: 0; }
+  .value-card h3 { margin-top: 17px; }
+  .page-cta { align-items: flex-start; flex-direction: column; padding: 25px; }
+}
