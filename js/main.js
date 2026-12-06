@@ -80,6 +80,45 @@
     revealTargets.forEach((element) => revealObserver.observe(element));
   }
 
+  // Accessible category filters for the school notices board.
+  const noticeFilters = document.querySelectorAll("[data-notice-filter]");
+  const noticeEmptyTitle = document.querySelector("#notice-empty-title");
+  const noticeEmptyCopy = document.querySelector("#notice-empty-copy");
+  if (noticeFilters.length && noticeEmptyTitle && noticeEmptyCopy) {
+    const emptyMessages = {
+      all: {
+        title: "No notices published yet",
+        copy: "There are currently no school-approved notices available on this prototype. Please contact the school for urgent or time-sensitive information."
+      },
+      academic: {
+        title: "No academic updates yet",
+        copy: "School-approved academic notices will appear here when they are ready to publish."
+      },
+      events: {
+        title: "No event announcements yet",
+        copy: "Confirmed school event announcements and related updates will appear in this collection."
+      },
+      circulars: {
+        title: "No circulars published yet",
+        copy: "Official circulars will be listed here after they have been confirmed and approved by the school."
+      }
+    };
+
+    noticeFilters.forEach((filter) => {
+      filter.addEventListener("click", () => {
+        const category = filter.dataset.noticeFilter;
+        const message = emptyMessages[category] || emptyMessages.all;
+        noticeFilters.forEach((item) => {
+          const active = item === filter;
+          item.classList.toggle("is-active", active);
+          item.setAttribute("aria-pressed", String(active));
+        });
+        noticeEmptyTitle.textContent = message.title;
+        noticeEmptyCopy.textContent = message.copy;
+      });
+    });
+  }
+
   // Scroll progress and compact header treatment.
   let scrollTicking = false;
   const updateScrollUI = () => {
