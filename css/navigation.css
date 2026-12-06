@@ -1,0 +1,80 @@
+/* Navigation hardening — kept separate so the mobile menu rules stay easy to audit. */
+.site-header { position: sticky; top: 0; z-index: 1000; }
+.header-inner { position: relative; }
+.primary-nav {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.primary-nav > a { text-decoration: none; }
+.menu-toggle {
+  position: relative;
+  z-index: 1002;
+  flex: 0 0 42px;
+  align-items: center;
+  justify-content: center;
+}
+@media (min-width: 721px) {
+  .primary-nav {
+    position: static;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(17px, 2.5vw, 34px);
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .menu-toggle { display: none; }
+}
+@media (max-width: 720px) {
+  .header-inner { position: relative; }
+  .menu-toggle { display: inline-flex; }
+  .primary-nav {
+    position: absolute;
+    z-index: 1001;
+    top: calc(100% + 1px);
+    left: -18px;
+    right: -18px;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    max-height: min(70vh, 480px);
+    overflow-y: auto;
+    margin: 0;
+    padding: 10px 18px 18px;
+    list-style: none;
+    background: #fff;
+    border: 1px solid #e5eaf0;
+    border-top: 0;
+    box-shadow: 0 18px 25px rgba(14, 38, 65, .12);
+  }
+  .primary-nav.is-open {
+    display: flex;
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .primary-nav > a {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
+    padding: 11px 5px;
+    color: #4c5c70;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid #edf0f3;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+  }
+  .primary-nav > a.nav-cta {
+    justify-content: space-between;
+    margin-top: 12px;
+    padding: 13px;
+    color: #102b50;
+    border: 1px solid #d8e1eb;
+  }
+}
