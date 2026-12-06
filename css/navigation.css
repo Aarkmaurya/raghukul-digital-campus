@@ -148,3 +148,11 @@
     transform: none;
   }
 }
+
+/* Keep the Contact call-to-action consistent and visibly current. */
+.nav-cta.active,
+.nav-cta[aria-current="page"] {
+  background: #102b50;
+  border-color: #102b50;
+  color: #fff;
+}
