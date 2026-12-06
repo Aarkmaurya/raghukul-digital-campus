@@ -18,6 +18,10 @@
       navigation.classList.remove("is-open");
     };
 
+    // Normalize the initial state so stale or mismatched markup cannot expose
+    // the mobile links before the user opens the menu.
+    closeMenu();
+
     menuButton.addEventListener("click", () => {
       const isOpen = menuButton.getAttribute("aria-expanded") === "true";
       menuButton.setAttribute("aria-expanded", String(!isOpen));
@@ -27,11 +31,17 @@
 
     navLinks.forEach((link) => link.addEventListener("click", closeMenu));
     document.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") closeMenu();
+      if (event.key === "Escape" && menuButton.getAttribute("aria-expanded") === "true") {
+        closeMenu();
+        menuButton.focus();
+      }
     });
     document.addEventListener("click", (event) => {
       if (!navigation.contains(event.target) && !menuButton.contains(event.target)) closeMenu();
     });
+    window.addEventListener("resize", () => {
+      if (window.matchMedia("(min-width: 721px)").matches) closeMenu();
+    }, { passive: true });
   }
 
   const sections = [...document.querySelectorAll("main section[id]")];
