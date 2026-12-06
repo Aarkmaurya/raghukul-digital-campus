@@ -58,3 +58,30 @@ Base: `main` at `2d41608d192338818f189c56fecbc9ebc576b0ca`
 - The stylesheet explicitly resets navigation list spacing/markers, defines desktop and mobile layouts, gives the mobile panel a bounded scroll area, and sets the open/closed states.
 - Static source checks passed for stylesheet order, matching navigation ID/ARIA control, mobile breakpoint, CSS open/closed selectors, JavaScript toggle class, and Escape handling.
 - Live browser verification is still pending. The connected browser session was unavailable, so this is a source-level improvement, not a confirmed runtime fix.
+
+## Multi-page rollout — first page completed (2026-12-06)
+
+### About Us page
+
+- Added `about.html` with responsive interior-page structure, breadcrumbs, introduction, learning principles, school profile placeholder, and next-step link.
+- Added `css/pages.css` for reusable interior-page layouts and mobile stacking.
+- Updated the homepage About navigation and relevant calls to action to open `about.html`.
+- Reused the existing brand, typography, navigation, footer, and reduced-motion-aware site interaction layer.
+- Kept school history, founding year, leadership, affiliation, recognition, statistics and other unverified details as explicit placeholders.
+
+### Static verification
+
+- 9 source checks passed for page title, navigation, stylesheet links, viewport, skip link, homepage links and shared CSS presence.
+- This is source-level verification only. No live browser/device test has been completed.
+- The new page is on the development branch only; it has not been merged or deployed to the public Pages site.
+
+### Page rollout tracker
+
+- [x] Home — existing Phase 1 homepage; further refinement remains.
+- [x] About Us — first dedicated interior page.
+- [ ] Academics
+- [ ] Facilities / Campus
+- [ ] Admissions
+- [ ] Gallery
+- [ ] Notices
+- [ ] Contact
