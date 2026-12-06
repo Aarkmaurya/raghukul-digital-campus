@@ -50,3 +50,11 @@ Base: `main` at `2d41608d192338818f189c56fecbc9ebc576b0ca`
 - No changes made to `main`.
 - No production deployment or merge performed.
 - No browser-level reproduction or fix verification completed yet.
+
+## Follow-up implementation (2026-12-06)
+
+- Added `css/navigation.css` as a dedicated navigation stylesheet.
+- Linked it after `css/style.css` in `index.html`, so the targeted navigation rules take precedence.
+- The stylesheet explicitly resets navigation list spacing/markers, defines desktop and mobile layouts, gives the mobile panel a bounded scroll area, and sets the open/closed states.
+- Static source checks passed for stylesheet order, matching navigation ID/ARIA control, mobile breakpoint, CSS open/closed selectors, JavaScript toggle class, and Escape handling.
+- Live browser verification is still pending. The connected browser session was unavailable, so this is a source-level improvement, not a confirmed runtime fix.
