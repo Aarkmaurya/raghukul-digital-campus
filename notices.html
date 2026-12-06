@@ -45,7 +45,42 @@
       <h1>Important information, <em>in one place.</em></h1>
       <p class="page-hero-copy">This section is reserved for school-approved notices, announcements, circulars and important dates.</p>
     </div></section>
-    <section class="page-section page-section-white"><div class="container"><p class="page-kicker">LATEST NOTICES</p><h2>School announcements <em>will appear here.</em></h2><div class="notice-empty"><span class="notice-empty-mark" aria-hidden="true">i</span><div><h3>No notices published yet</h3><p>There are currently no school-approved notices available on this prototype. Please contact the school for urgent or time-sensitive information.</p></div></div><div class="verification-note">Only notices confirmed and authorized by the school will be posted here. Publication dates and expiry information will be shown with each notice.</div></div></section>
+    <section class="page-section page-section-white notices-section">
+      <div class="container">
+        <div class="notices-heading">
+          <div>
+            <p class="page-kicker">THE NOTICE BOARD</p>
+            <h2>Stay informed, <em>stay connected.</em></h2>
+            <p class="notices-intro">Find school-approved circulars, academic updates, event announcements and important dates in one organized place.</p>
+          </div>
+          <div class="notices-total" aria-label="Published notices"><strong id="notice-total">0</strong><span>PUBLISHED</span></div>
+        </div>
+
+        <div class="notice-toolbar">
+          <div class="notice-filters" role="group" aria-label="Filter notices by category">
+            <button class="notice-filter is-active" type="button" data-notice-filter="all" aria-pressed="true">All notices <span>0</span></button>
+            <button class="notice-filter" type="button" data-notice-filter="academic" aria-pressed="false">Academic <span>0</span></button>
+            <button class="notice-filter" type="button" data-notice-filter="events" aria-pressed="false">Events <span>0</span></button>
+            <button class="notice-filter" type="button" data-notice-filter="circulars" aria-pressed="false">Circulars <span>0</span></button>
+          </div>
+          <p class="notice-updated"><span aria-hidden="true">●</span> Official updates only</p>
+        </div>
+
+        <div class="notice-list" id="notice-list" aria-live="polite" aria-relevant="additions text">
+          <div class="notice-empty notice-empty-enhanced" id="notice-empty">
+            <span class="notice-empty-mark" aria-hidden="true">i</span>
+            <div>
+              <p class="notice-empty-label">NOTICE BOARD</p>
+              <h3 id="notice-empty-title">No notices published yet</h3>
+              <p id="notice-empty-copy">There are currently no school-approved notices available on this prototype. Please contact the school for urgent or time-sensitive information.</p>
+              <span class="notice-empty-date">Publication dates will appear with approved notices.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="verification-note notice-verification"><strong>Information you can trust.</strong> Only notices confirmed and authorized by the school will be published. Expired or superseded notices will be clearly identified when the school provides that information.</div>
+      </div>
+    </section>
     <section class="page-section page-section-soft"><div class="container">
       <div class="page-cta"><div><h2>Looking for a specific update?</h2><p>For current announcements or urgent information, please contact the school directly.</p></div><a class="button button-light" href="contact.html">Contact the school <span aria-hidden="true">↗</span></a></div>
     </div></section>
