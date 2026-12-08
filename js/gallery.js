@@ -3,6 +3,8 @@
   const filters = document.querySelectorAll(".gallery-filter");
   const cards = document.querySelectorAll(".gallery-feature-card");
   const emptyState = document.querySelector("#gallery-empty");
+  const filterStatus = document.querySelector("#gallery-filter-status");
+  const categoryLabels = { all: "all collections", campus: "campus", learning: "learning", events: "events", projects: "projects" };
   if (!filters.length || !cards.length) return;
 
   filters.forEach((button) => {
@@ -21,6 +23,12 @@
         if (show) visible += 1;
       });
       if (emptyState) emptyState.hidden = visible !== 0;
+      if (filterStatus) {
+        const label = categoryLabels[selected] || "selected collections";
+        filterStatus.textContent = visible === 1
+          ? `Showing 1 collection: ${label}.`
+          : `Showing ${visible} collections: ${label}.`;
+      }
     });
   });
 })();
