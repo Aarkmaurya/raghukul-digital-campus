@@ -43,6 +43,13 @@ jobs:
           test -d css
           test -d js
 
+      - name: Prepare website artifact
+        run: |
+          set -eu
+          mkdir -p _site
+          cp index.html about.html academics.html facilities.html admissions.html gallery.html notices.html contact.html _site/
+          cp -R css js assets _site/
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
@@ -50,18 +57,7 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           name: github-pages-${{ github.run_attempt }}
-          path: |
-            index.html
-            about.html
-            academics.html
-            facilities.html
-            admissions.html
-            gallery.html
-            notices.html
-            contact.html
-            css/
-            js/
-            assets/
+          path: _site/
 
       - name: Deploy website
         id: deployment
