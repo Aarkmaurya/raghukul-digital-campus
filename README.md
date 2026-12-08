@@ -64,3 +64,17 @@ Do not commit or publish student personal data, passwords, private documents, pa
 ## Production status
 
 Production launch is not approved yet. Real school content, Coordinator sign-off, live-device/accessibility testing, and final privacy/security checks remain outstanding. Custom domain and DNS configuration are intentionally deferred until the rest of the project is complete and production approval is received.
+
+
+## Product planning documents
+
+The next stage is the design of a private, role-based Digital Campus application. This is a separate future system; the current GitHub Pages website remains public and static.
+
+Start here:
+- [Product Requirements Document](PRD.md)
+- [Dashboard Requirements](docs/DASHBOARD_REQUIREMENTS.md)
+- [Role & Permission Matrix](docs/ROLE_PERMISSION_MATRIX.md)
+- [Coordinator Meeting Checklist](docs/COORDINATOR_MEETING_CHECKLIST.md)
+- [Complete documentation index](docs/README.md)
+
+All product documents are drafts for Coordinator/Management review. No private dashboard, login, student data, fee data or payment feature is deployed to GitHub Pages.
