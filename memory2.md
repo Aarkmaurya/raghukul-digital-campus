@@ -10,7 +10,7 @@ Base commit: 1fafb7018eabea47f1d47b716f42f13ada568f40
 - Current public site is static HTML/CSS/JS hosted on GitHub Pages.
 - No login, backend, private dashboard, database, payments or real student data.
 - Custom domain remains deferred until all work is complete and school approval is received.
-- Latest known GitHub Pages deployment run #48041913848 completed successfully; uploaded artifact contains only intended website files.
+- Latest verified GitHub Pages deployment run #48062319434 completed successfully for main commit a1901a9ba06c62f564ecf49c6449222168457772. The workflow stages only the eight public HTML pages plus css/, js/ and assets/ into the Pages artifact; planning docs and memory notes are excluded.
 
 ## Product blueprint prepared in this update
 - Root PRD.md.
@@ -51,7 +51,7 @@ Base commit: 1fafb7018eabea47f1d47b716f42f13ada568f40
 - User is a minor; parent/guardian must be involved in any contract, payment or legal commitment.
 
 ## Next steps
-1. Complete PR review and merge after documentation link/content checks.
+1. PR #16 is merged and its GitHub Pages deployment run #48062319434 succeeded. Documentation index and handoff status were then corrected in PR #17.
 2. User presents public prototype and the Coordinator meeting checklist.
 3. Record answers as Confirmed / Proposed / Pending.
 4. Update PRD, role matrix, open questions and roadmap based on actual school decisions.
