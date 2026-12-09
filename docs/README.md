@@ -2,6 +2,7 @@
 
 ## Product blueprint (draft — pending school approval)
 - [Product Requirements Document](../PRD.md)
+- [Role-specific Dashboard Requirements](DASHBOARD_REQUIREMENTS.md)
 - [Role & Permission Matrix](ROLE_PERMISSION_MATRIX.md)
 - [User Journeys & Operational Workflows](USER_FLOWS.md)
 - [Proposed System Architecture](SYSTEM_ARCHITECTURE.md)
