@@ -22,9 +22,5 @@
 - [Phase 6 Coordinator Review Pack](PHASE_6_COORDINATOR_REVIEW_PACK.md)
 - [Phase 7 Production Readiness](PHASE_7_PRODUCTION_READINESS.md)
 
-## Developer design tooling
-- [UI/UX Pro Max skill snapshot and usage notes](../.agents/skills/ui-ux-pro-max/README.md)
-- Skill entry point: `../.agents/skills/ui-ux-pro-max/SKILL.md`
-
 ## Document status
 All product blueprint documents are drafts for discovery. They are not production authorization, a final school policy, legal advice or a commitment to a specific technology, timeline or cost. Record Coordinator/Management decisions before implementation.
