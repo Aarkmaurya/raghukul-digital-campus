@@ -3,34 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Non-functional concept preview for the Raghukul Digital Campus Coordinator dashboard.">
+<meta name="description" content="Non-functional, sample-data concept preview for the Raghukul Digital Campus Coordinator dashboard.">
+<meta name="theme-color" content="#102b50">
 <title>Coordinator Dashboard Concept | Raghukul Digital Campus</title>
 <style>
-:root{color-scheme:light;--navy:#102b50;--blue:#245b9b;--ink:#172b45;--muted:#68788d;--line:#e3eaf2;--bg:#f4f7fb;--white:#fff;--soft:#eaf1f9}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}.demo{background:#fff4d8;color:#6e4b00;text-align:center;padding:9px 14px;font-size:13px;font-weight:700}.shell{display:flex;min-height:100vh}.side{width:245px;background:var(--navy);color:#fff;padding:25px 17px;flex-shrink:0}.brand{font-size:18px;font-weight:800;letter-spacing:.2px;padding:5px 10px 28px}.brand small{display:block;color:#b9cce2;font-size:12px;font-weight:500}.nav-label{color:#9db4d0;text-transform:uppercase;font-size:10px;letter-spacing:1.2px;padding:12px 10px 7px}.nav a{display:block;color:#dce8f6;text-decoration:none;padding:10px;border-radius:8px;margin:3px 0}.nav a.active,.nav a:hover{background:#24476e;color:white}.side-note{margin:35px 8px 0;padding:12px;border:1px solid #3a587a;border-radius:9px;color:#c7d7e9;font-size:12px}.main{flex:1;min-width:0}.top{height:72px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 32px}.crumb{color:var(--muted);font-size:13px}.profile{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700}.avatar{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--blue);font-weight:800}.content{max-width:1200px;margin:auto;padding:32px}.welcome{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:24px}.eyebrow{color:var(--blue);font-weight:700;font-size:12px;letter-spacing:.7px;text-transform:uppercase}.welcome h1{margin:4px 0;font-size:27px;color:var(--navy)}.welcome p{margin:0;color:var(--muted)}.year{background:#fff;border:1px solid var(--line);border-radius:9px;padding:9px 13px;font-size:13px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.card{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px;box-shadow:0 2px 7px #102b5008}.metric-label{color:var(--muted);font-size:13px}.metric{font-size:25px;font-weight:800;color:var(--navy);margin:9px 0 3px}.metric-foot{font-size:12px;color:#7b899a}.section{margin-top:25px}.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.section h2{font-size:17px;margin:0;color:var(--navy)}.section-head span{font-size:12px;color:var(--muted)}.panels{display:grid;grid-template-columns:1.25fr 1fr;gap:15px}.list{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.item{display:flex;justify-content:space-between;gap:15px;padding:15px 18px;border-bottom:1px solid var(--line)}.item:last-child{border:0}.item strong{display:block;font-size:13px}.item small{color:var(--muted)}.tag{font-size:11px;font-weight:700;padding:4px 8px;border-radius:20px;background:var(--soft);color:var(--blue);height:max-content;white-space:nowrap}.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.action{background:#fff;border:1px solid var(--line);border-radius:10px;padding:15px;text-decoration:none;color:var(--ink);font-weight:700;font-size:13px}.action span{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-top:4px}.notice{margin-top:22px;background:#edf4fc;border:1px solid #d6e4f4;color:#355574;padding:14px 16px;border-radius:10px;font-size:12px}.footer{padding:22px 32px;color:var(--muted);font-size:11px}@media(max-width:900px){.side{width:205px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:1fr}}@media(max-width:620px){.shell{display:block}.side{width:100%;padding:12px 14px}.brand{padding:4px 7px 10px}.nav{display:flex;overflow:auto;gap:4px}.nav-label,.side-note{display:none}.nav a{white-space:nowrap;padding:8px 10px;font-size:12px}.top{height:58px;padding:0 17px}.content{padding:22px 16px}.welcome{display:block}.year{display:inline-block;margin-top:12px}.grid{gap:9px}.card{padding:13px}.metric{font-size:21px}.actions{grid-template-columns:1fr 1fr}.footer{padding:18px 16px}}
+:root{color-scheme:light dark;--navy:#102b50;--blue:#245b9b;--ink:#172b45;--muted:#52647a;--line:#dce5ef;--bg:#f4f7fb;--surface:#fff;--soft:#eaf1f9;--soft-ink:#244d78;--notice:#fff6df;--notice-ink:#684b0a;--shadow:0 5px 18px #102b5010}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}.demo{background:var(--notice);color:var(--notice-ink);text-align:center;padding:8px 14px;font-size:12px;font-weight:750;letter-spacing:.2px}.shell{display:flex;min-height:calc(100vh - 34px)}.side{width:248px;background:var(--navy);color:#fff;padding:23px 16px;flex-shrink:0}.brand{font-size:18px;font-weight:800;letter-spacing:.2px;padding:5px 10px 25px}.brand small{display:block;color:#c4d5e8;font-size:12px;font-weight:500}.nav-label{color:#b9cbe0;text-transform:uppercase;font-size:10px;letter-spacing:1.2px;padding:12px 10px 7px}.nav a{display:flex;align-items:center;gap:11px;color:#e3edf8;text-decoration:none;padding:10px 11px;border-radius:9px;margin:3px 0;font-size:13px;min-height:44px}.nav a.active,.nav a:hover{background:#294b72;color:#fff}.nav svg,.action svg,.metric-icon,.top-icon{width:18px;height:18px;flex:0 0 18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.side-note{margin:28px 7px 0;padding:12px;border:1px solid #527092;border-radius:9px;color:#e1ebf6;font-size:12px}.main{flex:1;min-width:0}.top{min-height:70px;background:var(--surface);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;gap:15px}.top-left,.top-right{display:flex;align-items:center;gap:12px}.crumb{color:var(--muted);font-size:13px}.search{width:min(290px,30vw);border:1px solid var(--line);border-radius:9px;background:var(--bg);padding:9px 12px;color:var(--ink);font:inherit;font-size:13px}.icon-button,.menu-button{width:42px;height:42px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer}.icon-button:hover,.menu-button:hover{background:var(--soft)}.profile{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:700}.profile small{font-weight:400;color:var(--muted)}.avatar{width:35px;height:35px;border-radius:50%;display:grid;place-items:center;background:var(--soft);color:var(--soft-ink);font-weight:800}.menu-button{display:none}.content{max-width:1240px;margin:auto;padding:30px}.welcome{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:17px}.eyebrow{color:var(--blue);font-weight:750;font-size:11px;letter-spacing:.8px;text-transform:uppercase}.welcome h1{margin:4px 0;font-size:27px;line-height:1.2;color:var(--ink)}.welcome p{margin:5px 0 0;color:var(--muted)}.year{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:9px 13px;font-size:12px;color:var(--muted)}.notice{display:flex;gap:10px;align-items:flex-start;background:var(--soft);border:1px solid var(--line);color:var(--soft-ink);padding:13px 15px;border-radius:11px;font-size:12px;margin:0 0 18px}.notice strong{display:block;margin-bottom:2px}.notice svg{width:19px;height:19px;flex:0 0 19px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:17px;box-shadow:var(--shadow);transition:transform .18s ease,box-shadow .18s ease}.card:hover{transform:translateY(-2px);box-shadow:0 9px 22px #102b5018}.card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.metric-label{color:var(--muted);font-size:12px;font-weight:600}.metric-icon{width:34px;height:34px;flex-basis:34px;padding:8px;border-radius:9px;background:var(--soft);color:var(--soft-ink)}.metric{font-size:27px;font-weight:800;color:var(--ink);margin:8px 0 1px;line-height:1.2}.metric-foot{font-size:11px;color:var(--muted)}.sample{font-size:10px;color:var(--muted);margin-top:8px}.fee-card{background:color-mix(in srgb,var(--surface) 92%,var(--bg));border-style:dashed}.fee-card .metric{font-size:17px;color:var(--muted)}.fee-card .metric-icon{background:transparent;border:1px solid var(--line);color:var(--muted)}.section{margin-top:23px;scroll-margin-top:86px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:11px}.section h2{font-size:17px;margin:0;color:var(--ink)}.section-head span{font-size:11px;color:var(--muted)}.panels{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}.panel-title{padding:15px 17px 10px;font-size:13px;font-weight:750}.progress-row{padding:8px 17px 14px}.progress-meta{display:flex;justify-content:space-between;gap:10px;font-size:12px;margin-bottom:7px}.progress-meta span:last-child{font-weight:750}.track{height:8px;background:var(--line);border-radius:20px;overflow:hidden}.bar{height:100%;background:var(--blue);border-radius:20px}.item{display:flex;justify-content:space-between;gap:14px;padding:13px 17px;border-top:1px solid var(--line)}.item strong{display:block;font-size:12px}.item small{display:block;color:var(--muted);font-size:11px;margin-top:2px}.tag{font-size:10px;font-weight:750;padding:4px 8px;border-radius:20px;background:var(--soft);color:var(--soft-ink);height:max-content;white-space:nowrap}.quick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}.action{display:flex;align-items:flex-start;gap:11px;background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:14px;text-decoration:none;color:var(--ink);font-weight:700;font-size:12px;min-height:78px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}.action:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:var(--shadow)}.action span{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-top:3px}.action svg{color:var(--blue);margin-top:1px}.footer{padding:22px 30px;color:var(--muted);font-size:11px}.notification-panel{position:absolute;right:130px;top:62px;z-index:5;width:250px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:11px;box-shadow:var(--shadow);font-size:12px}.notification-panel[hidden]{display:none}.notification-panel strong{display:block;margin-bottom:5px}.notification-panel p{margin:0;color:var(--muted)}:focus-visible{outline:3px solid #5b9be0;outline-offset:3px}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.panels{grid-template-columns:1fr}}
+@media(max-width:680px){html{scroll-padding-top:70px}.shell{display:block}.side{position:fixed;z-index:10;top:34px;bottom:0;left:0;width:min(285px,86vw);padding:18px 15px;transform:translateX(-105%);transition:transform .22s ease;box-shadow:12px 0 30px #0002}.side.open{transform:translateX(0)}.brand{padding:4px 8px 18px}.nav-label{padding-top:8px}.side-note{margin-top:18px}.menu-button{display:grid}.top{min-height:62px;padding:0 14px}.top-left,.top-right{gap:8px}.crumb{font-size:12px}.search{display:none}.profile span{display:none}.content{padding:22px 15px}.welcome{display:block}.welcome h1{font-size:24px}.year{display:inline-block;margin-top:12px}.grid{gap:9px}.card{padding:13px}.metric{font-size:23px}.metric-icon{width:31px;height:31px;flex-basis:31px}.quick-grid{gap:8px}.action{padding:12px;min-height:72px}.footer{padding:18px 15px}.notification-panel{right:14px;top:91px}}
+@media(max-width:360px){.grid{grid-template-columns:1fr 1fr}.metric{font-size:21px}.card{padding:11px}.quick-grid{grid-template-columns:1fr 1fr}}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--navy:#0a1b30;--blue:#83b7f0;--ink:#e7edf6;--muted:#b0bfd1;--line:#34465b;--bg:#111d2b;--surface:#19283a;--soft:#233a54;--soft-ink:#d5e8ff;--notice:#3a301b;--notice-ink:#f5dda0;--shadow:0 5px 18px #0003}.side{background:#0a1b30}.nav a.active,.nav a:hover{background:#1e3b5c}.bar{background:#83b7f0}.metric-icon{color:#d5e8ff}.fee-card{background:#172536}.demo{background:#3a301b;color:#f5dda0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 </style>
 </head>
 <body>
-<div class="demo">CONCEPT PREVIEW · NOT A LIVE SCHOOL SYSTEM · ALL VALUES ARE PLACEHOLDERS</div>
+<div class="demo">CONCEPT PREVIEW · SAMPLE DATA ONLY · NOT A LIVE SCHOOL SYSTEM</div>
 <div class="shell">
-<aside class="side"><div class="brand">RAGHUKUL <small>Digital Campus · Concept UI</small></div>
-<nav class="nav" aria-label="Concept navigation"><div class="nav-label">Workspace</div>
-<a class="active" href="#overview">Overview</a><a href="#academics">Academic Operations</a><a href="#timetable">Timetable</a><a href="#notices">Notices</a><a href="#accounts">Accounts</a><a href="#support">Help & Support</a></nav>
-<div class="side-note">Coordinator role · Academic management workspace. Fee information is summary-only.</div></aside>
-<main class="main"><header class="top"><div class="crumb">Workspace / Coordinator</div><div class="profile"><div class="avatar" aria-hidden="true">C</div><span>Coordinator<br><small style="font-weight:400;color:#68788d">Preview account</small></span></div></header>
-<div class="content" id="overview"><div class="welcome"><div><div class="eyebrow">Academic overview</div><h1>Coordinator Dashboard</h1><p>A focused view of academic operations and pending work.</p></div><div class="year">Academic year: <strong>Not configured</strong></div></div>
-<div class="grid" aria-label="Placeholder summary cards">
-<div class="card"><div class="metric-label">Classes & sections</div><div class="metric">—</div><div class="metric-foot">Awaiting school structure</div></div>
-<div class="card"><div class="metric-label">Teacher assignments</div><div class="metric">—</div><div class="metric-foot">No staff data connected</div></div>
-<div class="card"><div class="metric-label">Academic tasks</div><div class="metric">—</div><div class="metric-foot">Attendance · Homework · Results</div></div>
-<div class="card"><div class="metric-label">Fee summary</div><div class="metric">—</div><div class="metric-foot">Summary view only · no transactions</div></div>
+<aside class="side" id="sidebar">
+  <div class="brand">RAGHUKUL <small>Digital Campus · Concept UI</small></div>
+  <nav class="nav" aria-label="Coordinator navigation">
+    <div class="nav-label">Workspace</div>
+    <a class="active" href="#overview" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Overview</a>
+    <a href="#academics"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg>Academic Operations</a>
+    <a href="#progress"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h17"/><path d="m7 15 4-4 3 2 6-7"/></svg>Progress</a>
+    <a href="#pending"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Pending Work</a>
+    <a href="#quick-actions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg>Quick Actions</a>
+    <a href="#support"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.3 1.7c-1.1 1.1-1.9 1.4-1.9 3"/><path d="M12 17h.01"/></svg>Help & Support</a>
+  </nav>
+  <div class="side-note">Coordinator role · Academic management workspace. Fee information is summary-only.</div>
+</aside>
+<main class="main">
+<header class="top">
+  <div class="top-left"><button class="menu-button" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><svg class="top-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="crumb">Workspace / Coordinator</div></div>
+  <div class="top-right">
+    <label class="sr-only" for="taskSearch">Search sample pending tasks</label><input class="search" id="taskSearch" type="search" placeholder="Search pending tasks…" autocomplete="off">
+    <button class="icon-button" id="notificationToggle" type="button" aria-label="Show sample notifications" aria-expanded="false" aria-controls="notificationPanel"><svg class="top-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/></svg></button>
+    <div class="profile"><div class="avatar" aria-hidden="true">C</div><span>Coordinator<br><small>Preview account</small></span></div>
+  </div>
+  <div class="notification-panel" id="notificationPanel" hidden><strong>Sample notifications</strong><p>These are illustrative UI examples only. No school notifications are connected.</p></div>
+</header>
+<div class="content" id="overview">
+  <div class="welcome"><div><div class="eyebrow">Academic overview</div><h1>Coordinator Dashboard</h1><p>A focused view of academic operations and pending work.</p></div><div class="year">Academic year: <strong>Demo preview</strong></div></div>
+  <div class="notice" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><div><strong>Permission boundary · Fee summary only</strong>Coordinator can review fee summaries only in this concept. Collection, payment verification, discounts, refunds and financial settings are excluded.</div></div>
+  <div class="grid" aria-label="Illustrative sample summary cards">
+    <div class="card"><div class="card-top"><div class="metric-label">Classes & sections</div><svg class="metric-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/></svg></div><div class="metric">12</div><div class="metric-foot">Illustrative sample count</div><div class="sample">Not actual school data</div></div>
+    <div class="card"><div class="card-top"><div class="metric-label">Teacher assignments</div><svg class="metric-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m8-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8-1a4 4 0 0 0 0-7m4 18v-2a4 4 0 0 0-3-3.87"/></svg></div><div class="metric">28</div><div class="metric-foot">Illustrative sample count</div><div class="sample">Not actual staff data</div></div>
+    <div class="card"><div class="card-top"><div class="metric-label">Items needing review</div><svg class="metric-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div class="metric">03</div><div class="metric-foot">Sample pending tasks below</div><div class="sample">Demo workflow only</div></div>
+    <div class="card fee-card"><div class="card-top"><div class="metric-label">Fee summary</div><svg class="metric-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg></div><div class="metric">View only</div><div class="metric-foot">No transactions or controls</div><div class="sample">Restricted by Coordinator role</div></div>
+  </div>
+  <section class="section" id="progress"><div class="section-head"><h2>Academic progress</h2><span>Illustrative sample indicators</span></div><div class="panel">
+    <div class="progress-row"><div class="progress-meta"><span>Attendance review completion</span><span>82%</span></div><div class="track" role="progressbar" aria-label="Sample attendance review completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="82"><div class="bar" style="width:82%"></div></div></div>
+    <div class="progress-row"><div class="progress-meta"><span>Homework review completion</span><span>76%</span></div><div class="track" role="progressbar" aria-label="Sample homework review completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="76"><div class="bar" style="width:76%"></div></div></div>
+  </div></section>
+  <section class="section" id="pending"><div class="section-head"><h2>Needs attention</h2><span>3 illustrative tasks</span></div><div class="panel" id="taskList">
+    <div class="item" data-task="attendance class review"><div><strong>Attendance review · Sample Class A</strong><small>Illustrative task · No real class data</small></div><span class="tag">Review</span></div>
+    <div class="item" data-task="homework submission check"><div><strong>Homework submission check</strong><small>Illustrative task · No student records</small></div><span class="tag">Pending</span></div>
+    <div class="item" data-task="exam schedule draft"><div><strong>Exam schedule draft review</strong><small>Illustrative task · No dates configured</small></div><span class="tag">Draft</span></div>
+    <div class="item" id="emptySearch" hidden><div><strong>No matching sample tasks</strong><small>Try another search term.</small></div></div>
+  </div></section>
+  <section class="section" id="academics"><div class="section-head"><h2>Academic operations</h2><span>Concept modules · no live actions</span></div><div class="panel">
+    <div class="item"><div><strong>Attendance monitoring</strong><small>Review class-wise completion and correction requests.</small></div><span class="tag">Academic</span></div>
+    <div class="item"><div><strong>Timetable & exam schedule</strong><small>Review schedules and upcoming academic dates.</small></div><span class="tag">Academic</span></div>
+    <div class="item"><div><strong>Homework & results</strong><small>Monitor submissions and result workflow status.</small></div><span class="tag">Academic</span></div>
+    <div class="item"><div><strong>Notices</strong><small>Prepare and publish notices within approved permissions.</small></div><span class="tag">Communication</span></div>
+  </div></section>
+  <section class="section" id="quick-actions"><div class="section-head"><h2>Quick actions</h2><span>Account areas are separate from academic monitoring</span></div><div class="quick-grid">
+    <a class="action" href="#quick-actions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m8-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg><div>Teacher accounts<span>Manage teacher accounts</span></div></a>
+    <a class="action" href="#quick-actions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15Z"/></svg><div>Student accounts<span>Manage student accounts</span></div></a>
+    <a class="action" href="#quick-actions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2m8-10a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8-1a4 4 0 0 0 0-7m4 18v-2a4 4 0 0 0-3-3.87"/></svg><div>Parent accounts<span>Manage parent accounts</span></div></a>
+    <a class="action" href="#support"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.3 1.7c-1.1 1.1-1.9 1.4-1.9 3m0 3h.01"/></svg><div>Help & Support<span>Technical support information</span></div></a>
+  </div></section>
 </div>
-<section class="section" id="academics"><div class="section-head"><h2>Academic operations</h2><span>Concept modules</span></div><div class="panels"><div class="list">
-<div class="item"><div><strong>Attendance monitoring</strong><small>Review class-wise completion and correction requests.</small></div><span class="tag">Academic</span></div>
-<div class="item" id="timetable"><div><strong>Timetable & exam schedule</strong><small>Review schedules and upcoming academic dates.</small></div><span class="tag">Academic</span></div>
-<div class="item"><div><strong>Homework & results</strong><small>Monitor submissions and result workflow status.</small></div><span class="tag">Academic</span></div>
-<div class="item" id="notices"><div><strong>Notices</strong><small>Prepare and publish notices within approved permissions.</small></div><span class="tag">Communication</span></div>
-</div><div class="actions" id="accounts"><a class="action" href="#accounts">Teacher accounts<span>Manage teacher accounts</span></a><a class="action" href="#accounts">Student accounts<span>Manage student accounts</span></a><a class="action" href="#accounts">Parent accounts<span>Manage parent accounts</span></a><a class="action" href="#support">Help & Support<span>Raise a technical support request</span></a></div></div></section>
-<div class="notice"><strong>Permission boundary:</strong> This concept does not include fee collection, cash entries, payment verification, discounts, refunds, financial settings, or Manager/Principal/Fees Counter/Developer account administration.</div>
-</div><div class="footer" id="support">Design-only preview. No authentication, database, API, real school information, personal data, or operational actions are connected.</div></main></div>
-</body></html>
+<div class="footer" id="support">Design-only preview. No authentication, database, API, real school information, personal data, or operational actions are connected. All figures and tasks are synthetic examples.</div>
+</main>
+</div>
+<script>
+(() => {
+  const sidebar = document.getElementById('sidebar');
+  const menu = document.getElementById('menuToggle');
+  const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
+  const sections = navLinks.map(link => document.querySelector(link.getAttribute('href'))).filter(Boolean);
+  const closeMenu = () => { sidebar.classList.remove('open'); menu.setAttribute('aria-expanded','false'); menu.setAttribute('aria-label','Open navigation'); };
+  menu.addEventListener('click', () => {
+    const open = !sidebar.classList.contains('open');
+    sidebar.classList.toggle('open', open);
+    menu.setAttribute('aria-expanded', String(open));
+    menu.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+  });
+  navLinks.forEach(link => link.addEventListener('click', () => closeMenu()));
+  document.addEventListener('keydown', event => { if(event.key === 'Escape') closeMenu(); });
+  const setActive = id => navLinks.forEach(link => {
+    const active = link.getAttribute('href') === '#' + id;
+    if(active){link.classList.add('active');link.setAttribute('aria-current','page');}
+    else{link.classList.remove('active');link.removeAttribute('aria-current');}
+  });
+  if('IntersectionObserver' in window){
+    const observer = new IntersectionObserver(entries => {
+      const visible = entries.filter(entry => entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
+      if(visible) setActive(visible.target.id);
+    }, {rootMargin:'-18% 0px -68% 0px',threshold:[0,.15,.35,.6]});
+    sections.forEach(section => observer.observe(section));
+  }
+  navLinks.forEach(link => link.addEventListener('click', () => setActive(link.hash.slice(1))));
+  const search = document.getElementById('taskSearch');
+  const tasks = [...document.querySelectorAll('#taskList .item[data-task]')];
+  const empty = document.getElementById('emptySearch');
+  search.addEventListener('input', () => {
+    const q = search.value.trim().toLowerCase();
+    let shown = 0;
+    tasks.forEach(task => {const match = task.dataset.task.includes(q);task.hidden=!match;if(match)shown++;});
+    empty.hidden = shown !== 0;
+  });
+  const notify = document.getElementById('notificationToggle');
+  const panel = document.getElementById('notificationPanel');
+  notify.addEventListener('click', () => {const open=panel.hidden;panel.hidden=!open;notify.setAttribute('aria-expanded',String(open));});
+  document.addEventListener('click', event => {if(!panel.contains(event.target)&&!notify.contains(event.target)){panel.hidden=true;notify.setAttribute('aria-expanded','false');}});
+})();
+</script>
+</body>
+</html>
